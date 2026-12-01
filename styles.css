@@ -22,6 +22,10 @@
 @media(max-width:680px){.visual{overflow:visible}.portrait-card{width:120px;left:0}.terminal{margin-left:78px}.cert-image{height:135px}}
 @media(max-width:390px){.portrait-card{width:105px}.terminal{margin-left:68px}.cert-image{height:120px}}
 
+@media(max-width:650px){.terminal{width:calc(100% - 78px)}}
+@media(max-width:680px){.orbit{width:min(320px,70vw);height:200px}}
+@media(max-width:390px){.terminal{width:calc(100% - 68px)}}
+
 /* Final certificate gallery behavior */
 .cert-image{display:block;text-decoration:none;cursor:zoom-in}
 .cert-image img{z-index:1}
